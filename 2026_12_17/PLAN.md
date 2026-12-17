@@ -1,0 +1,22 @@
+# PLAN — 模型參數與超參數講義與實作
+
+- [x] 階段一：確認環境與教材方向
+  - [x] 確認 `2026_12_17` 工作目錄與 `.agents/rules/working-directory.md` 規則
+  - [x] 確認課堂 Python 環境可用（uv 虛擬環境、scikit-learn、nbconvert、mplfonts）
+  - [x] 完成 `SPEC.md` 規格與驗收評分表
+- [x] 階段二：撰寫計畫與任務
+  - [x] 建立 `PLAN.md`（本檔）
+  - [x] 建立 `tasks.md` 任務清單
+- [x] 階段三：委派 opencode 實作
+  - [x] 透過 herdr-core（hc）啟動 opencode 背景代理，指定在 `2026_12_17` 工作
+  - [x] 提供 SPEC、PLAN、tasks 與驗收標準，要求 opencode 完成兩個交付檔案並執行 Notebook
+  - [x] 等待 opencode 回報完成或卡住
+- [x] 階段四：驗收與評分（最多 3 輪）
+  - [x] 檢查檔案存在、Markdown 章節與內容正確性
+  - [x] 檢查 Notebook JSON 結構、cell 執行狀態、輸出與錯誤
+  - [x] 實際重新以課堂環境執行 Notebook 驗證可重現
+  - [x] 依評分表評分；低於 90 分時列出缺失與改進指示，要求 opencode 修正後重新驗收
+  - [x] 第 3 次仍未達 90 分時，由 supervisor 直接完成修正
+- [x] 階段五：收尾
+  - [x] 更新 `tasks.md` 勾選狀態
+  - [x] 彙整最終交付檔案、驗收分數與重點給使用者
